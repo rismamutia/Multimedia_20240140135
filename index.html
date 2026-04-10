@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Chibi Maruko-chan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container-main">
+
+  <header>
+    <h1>Chibi Maruko-chan</h1>
+  </header>
+
+  <section class="card desc">
+    <h2>Deskripsi Anime</h2>
+    <p>
+      Chibi Maruko-chan adalah anime yang menceritakan kehidupan sehari-hari seorang
+      anak perempuan bernama Maruko. Dengan sifatnya yang santai, lucu, dan terkadang
+      sedikit malas, Maruko menjalani berbagai pengalaman sederhana bersama keluarga
+      dan teman-temannya. Cerita ini penuh dengan humor ringan, kehangatan keluarga,
+      serta pesan kehidupan yang dekat dengan keseharian.
+    </p>
+  </section>
+
+  <section class="card">
+    <h2>Video Opening</h2>
+    <button onclick="alert('Video ini lokal!')">Klik Info</button>
+    <video controls>
+      <source src="Video Maruko Chan.mp4" type="video/mp4">
+    </video>
+  </section>
+
+<section class="card">
+  <h2>Video YouTube</h2>
+  <button onclick="alert('Video ini dari YouTube!')">Klik Info</button>
+
+  <div class="video-wrapper">
+    <iframe 
+      src="https://www.youtube.com/embed/H0gkCn9X-D4"
+      frameborder="0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+      allowfullscreen>
+    </iframe>
+  </div>
+</section>
+
+
+  <section class="card">
+    <h2>Audio Lagu</h2>
+    <button onclick="alert('Ini adalah lagu tema Maruko!')">Klik Info</button>
+    <audio controls>
+      <source src="Audio Maruko Chan.mp3" type="audio/mp3">
+    </audio>
+  </section>
+
+  <section class="card">
+    <h2>Poster Chibi Maruko</h2>
+    <button onclick="alert('Ini adalah gambar Maruko!')">Klik Info</button>
+    <img src="Poster Chibi Maruko Chan.jpg" alt="Chibi Maruko">
+  </section>
+
+</div>
+
+</body>
+</html>
